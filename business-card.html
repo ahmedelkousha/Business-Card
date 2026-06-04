@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البطاقة الرقمية - عبدالله بن مناور الظفيري</title>
+    <!-- Professional Arabic fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #ffffff;
+            /* White background */
+            --secondary-color: #f8f9fa;
+            /* Light gray */
+            --accent-color: #cfa25b;
+            /* Official gold */
+            --accent-hover: #b58d4a;
+            /* Darker gold */
+            --text-main: #00122e;
+            /* Dark navy for main text */
+            --text-muted: #4a5568;
+            /* Gray for muted text */
+            --bg-card: #ffffff;
+            /* White card */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Almarai', sans-serif;
+            background-color: var(--primary-color);
+            /* Optional: subtle background texture/gradient for depth on white */
+            background-image: radial-gradient(circle at 50% 0%, rgba(207, 162, 91, 0.05) 0%, transparent 70%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: var(--text-main);
+            position: relative;
+        }
+
+        .card-container {
+            position: relative;
+            z-index: 1;
+            background: var(--bg-card);
+            border: 2px solid rgba(207, 162, 91, 0.15);
+            /* Subtle gold border */
+            border-radius: 24px;
+            width: 100%;
+            max-width: 400px;
+            overflow: hidden;
+            /* Added beautiful card shadow */
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08), 0 5px 15px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-header {
+            position: relative;
+            height: 220px;
+            /* Using a light beige/gold gradient for the header to contrast the white image */
+            background: linear-gradient(to bottom, #fcfaf5, rgba(207, 162, 91, 0.15));
+            border-bottom: 3px solid var(--accent-color);
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+
+        .logo {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            /* Right positioned for RTL */
+            width: 110px;
+            height: auto;
+            z-index: 5;
+        }
+
+        .logo-new {
+            position: relative;
+
+            /* Right positioned for RTL */
+            width: 70%;
+            height: auto;
+            opacity: 0.5;
+        }
+
+        .person-image-wrapper {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 110%;
+            display: flex;
+            justify-content: center;
+            pointer-events: none;
+            overflow: hidden;
+            align-items: flex-end;
+        }
+
+        .person-image {
+            margin-bottom: -100px;
+            transform: scale(1.8) !important;
+            height: 95%;
+            object-fit: cover;
+            object-position: top;
+            /* Adding a gentle shadow behind the transparent person */
+            filter: drop-shadow(0 -5px 20px rgba(0, 0, 0, 0.1));
+            z-index: 2;
+        }
+
+        .card-body {
+            padding: 35px 30px;
+            text-align: center;
+            background: #ffffff;
+        }
+
+        .name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+
+        .role {
+            font-size: 1.05rem;
+            color: var(--accent-color);
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(207, 162, 91, 0.4), transparent);
+            margin: 20px 0;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 25px;
+            text-align: right;
+            padding: 0 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            padding: 8px 12px;
+            border-radius: 10px;
+            background: #fdfbf7;
+            border: 1px solid rgba(207, 162, 91, 0.1);
+        }
+
+        .contact-item:hover {
+            background: rgba(207, 162, 91, 0.08);
+            transform: translateX(-5px);
+            /* Move left in RTL */
+            border-color: rgba(207, 162, 91, 0.3);
+        }
+
+        .contact-item i {
+            color: var(--accent-color);
+            font-size: 1rem;
+            width: 10px;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social-icon {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: var(--secondary-color);
+            border: 1px solid rgba(0, 18, 46, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .social-icon:hover {
+            background: var(--accent-color);
+            color: #ffffff;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(207, 162, 91, 0.3);
+            border-color: var(--accent-color);
+        }
+
+        .actions {
+            margin-top: 30px;
+        }
+
+        /* 
+        .btn-save {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-color);
+            color: #ffffff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 8px 20px rgba(207, 162, 91, 0.25);
+            width: 100%;
+        }
+
+        .btn-save:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(207, 162, 91, 0.4);
+            background: var(--accent-hover);
+        }
+
+        .btn-save i {
+            margin-left: 10px;
+            font-size: 1.1rem;
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="card-container">
+        <!-- Header Section -->
+        <div class="card-header">
+            <!-- Logo -->
+            <img src="logo.png" alt="شعار المكتب" class="logo">
+
+            <!-- Transparent Person Image -->
+            <div class="person-image-wrapper">
+                <img src="dafiri.png" alt="عبدالله بن مناور الظفيري" class="person-image">
+            </div>
+        </div>
+
+        <!-- Card Body Section -->
+        <div class="card-body">
+            <!-- Name & Role -->
+            <h1 class="name">عبدالله بن مناور الظفيري</h1>
+            <h2 class="role">محامي ومستشار قانوني</h2>
+
+            <div class="divider"></div>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <a href="tel:+966509996192" class="contact-item" title="اتصال">
+                    <i class="fas fa-phone"></i>
+                    <span dir="ltr">050 999 6192</span>
+                </a>
+                <a href="mailto:media@aldhafiri-law.com" class="contact-item" title="بريد إلكتروني">
+                    <i class="fas fa-envelope"></i>
+                    <span>media@aldhafiri-law.com</span>
+                </a>
+                <a href="https://api.whatsapp.com/send/?phone=966509996192" class="contact-item" target="_blank"
+                    title="واتساب">
+                    <i class="fab fa-whatsapp"></i>
+                    <span dir="ltr">+966 50 999 6192</span>
+                </a>
+            </div>
+
+            <img src="logo.png" alt="شعار المكتب" class="logo-new">
+
+            <div class="divider"></div>
+
+            <!-- Social Links -->
+            <div class="social-links">
+                <a href="https://x.com/dhafiri_law" target="_blank" class="social-icon" title="اكس">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/aldhafiri_lawfirm" target="_blank" class="social-icon"
+                    title="انستقرام">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@aldhafiri_lawfirm" target="_blank" class="social-icon" title="تيك توك">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%D9%8A-11b63339a"
+                    target="_blank" class="social-icon" title="لينكد ان">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://aldhafiri-law.com" target="_blank" class="social-icon" title="الموقع الإلكتروني">
+                    <i class="fas fa-globe"></i>
+                </a>
+            </div>
+
+            <!-- Action Buttons -->
+            <!-- <div class="actions">
+                <a href="#" class="btn-save"><i class="fas fa-address-card"></i> حفظ جهة الاتصال</a>
+            </div> -->
+        </div>
+    </div>
+</body>
+
+</html>

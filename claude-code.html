@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>بطاقة عمل — مكتب الظفيري</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy: #00122e;
+  --gold: #cfa25b;
+  --cream: #fdfbf5;
+  --white: #ffffff;
+}
+body {
+  background: #ede8df;
+  background-image:
+    radial-gradient(ellipse at 30% 0%,   rgba(207,162,91,.1) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 100%, rgba(0,18,46,.06)   0%, transparent 50%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 32px 16px 40px;
+  font-family: 'Noto Naskh Arabic', serif;
+}
+.page-title {
+  font-size: 14px;
+  letter-spacing: .32em;
+  color: #8a7355;
+  text-align: center;
+  font-weight: 600;
+  direction: rtl;
+}
+.scene {
+  perspective: 1400px;
+  cursor: pointer;
+}
+.flipper {
+  width: 100%; height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .85s cubic-bezier(.4,0,.2,1);
+}
+.scene.flipped .flipper { transform: rotateY(180deg); }
+.face {
+  position: absolute; inset: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+/* FRONT */
+.front {
+  background: var(--navy);
+  box-shadow:
+    0 28px 70px rgba(0,18,46,.5),
+    inset 0  2px 0 rgba(207,162,91,.45),
+    inset 0 -2px 0 rgba(207,162,91,.3),
+    inset  2px 0 0 rgba(207,162,91,.3),
+    inset -2px 0 0 rgba(207,162,91,.3);
+}
+.f-hatch {
+  position: absolute; inset: 0; z-index: 0;
+  opacity: .035;
+  background-image: repeating-linear-gradient(45deg,var(--gold) 0,var(--gold) 1px,transparent 0,transparent 50%);
+  background-size: 18px 18px;
+}
+.f-frame {
+  position: absolute; inset: 11px; z-index: 1;
+  border: 1px solid rgba(207,162,91,.38);
+  border-radius: 11px;
+  pointer-events: none;
+}
+.f-frame::before {
+  content:''; position:absolute; inset:5px;
+  border:.5px solid rgba(207,162,91,.16);
+  border-radius:7px;
+}
+.f-bar { position:absolute; top:0; bottom:0; width:5px; z-index:1; }
+.f-bar.l { left:0;  background:linear-gradient(to bottom,transparent,var(--gold) 28%,var(--gold) 72%,transparent); }
+.f-bar.r { right:0; background:linear-gradient(to bottom,transparent,var(--gold) 28%,var(--gold) 72%,transparent); }
+.co {
+  position:absolute; width:28px; height:28px; z-index:3;
+  pointer-events:none;
+}
+.co.tl { top:14px; right:14px; }
+.co.tr { top:14px; left:14px;  transform:scaleX(-1); }
+.co.bl { bottom:14px; right:14px; transform:scaleY(-1); }
+.co.br { bottom:14px; left:14px;  transform:scale(-1,-1); }
+.f-seal-panel { position:absolute; z-index:4; display:flex; flex-direction:column; align-items:center; }
+.f-divider    { position:absolute; z-index:4; }
+.f-contact    { position:absolute; z-index:4; display:flex; flex-direction:column; }
+.clist { list-style:none; display:flex; flex-direction:column; }
+.clist li { display:flex; align-items:center; justify-content:flex-end; gap:9px; direction:rtl; }
+.clist li span,
+.clist li a { color:rgba(255,255,255,.73); direction:ltr; text-align:right; text-decoration:none; font-family:monospace; }
+.cicon {
+  border-radius:50%;
+  background:rgba(207,162,91,.12);
+  border:.5px solid rgba(207,162,91,.32);
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.cicon i { color:var(--gold); }
+.f-social { display:flex; }
+.sbtn {
+  border-radius:50%;
+  border:.5px solid rgba(207,162,91,.25);
+  display:flex; align-items:center; justify-content:center;
+  color:rgba(207,162,91,.6);
+  text-decoration:none;
+  transition:all .22s;
+}
+.sbtn:hover { background:rgba(207,162,91,.15); color:var(--gold); border-color:rgba(207,162,91,.5); }
+/* BACK */
+.back {
+  background: var(--cream);
+  transform: rotateY(180deg);
+  box-shadow:
+    0 28px 70px rgba(0,18,46,.32),
+    inset 0  2px 0 rgba(207,162,91,.4),
+    inset 0 -2px 0 rgba(207,162,91,.4),
+    inset  2px 0 0 rgba(207,162,91,.4),
+    inset -2px 0 0 rgba(207,162,91,.4);
+}
+.b-frame {
+  position:absolute; inset:11px; z-index:1;
+  border:1px solid rgba(207,162,91,.4); border-radius:11px; pointer-events:none;
+}
+.b-frame::before { content:''; position:absolute; inset:6px; border:.5px solid rgba(207,162,91,.2); border-radius:7px; }
+.b-band-t { position:absolute; top:0; left:0; right:0; background:var(--navy); border-radius:20px 20px 0 0; }
+.b-band-b { position:absolute; bottom:0; left:0; right:0; background:var(--navy); border-radius:0 0 20px 20px; }
+.b-line-t { position:absolute; left:0; right:0; height:3px; background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent); }
+.b-line-b { position:absolute; left:0; right:0; height:3px; background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent); }
+.b-corner { position:absolute; z-index:5; color:var(--gold); opacity:.5; font-style:normal; line-height:1; pointer-events:none; }
+.b-center { position:absolute; inset:0; z-index:4; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.hint { font-size:14px; letter-spacing:.28em; color:#9a8060; text-align:center; opacity:.8; direction:rtl; }
+</style>
+</head>
+<body>
+
+<p class="page-title">بطاقة عمل — مكتب الظفيري للمحاماة</p>
+
+<div class="scene" id="card" onclick="this.classList.toggle('flipped')" title="انقر للتقليب">
+  <div class="flipper">
+
+    <!-- FRONT -->
+    <div class="face front" id="front">
+      <div class="f-hatch"></div>
+      <div class="f-frame"></div>
+      <div class="f-bar l"></div>
+      <div class="f-bar r"></div>
+      <svg class="co tl" viewBox="0 0 28 28" fill="none"><path d="M2 26L2 2L26 2" stroke="#cfa25b" stroke-width="1" opacity=".6"/><path d="M2 13L7 13L7 7L13 7L13 2" stroke="#cfa25b" stroke-width=".7" opacity=".35"/><circle cx="2" cy="2" r="2" fill="#cfa25b" opacity=".5"/></svg>
+      <svg class="co tr" viewBox="0 0 28 28" fill="none"><path d="M2 26L2 2L26 2" stroke="#cfa25b" stroke-width="1" opacity=".6"/><path d="M2 13L7 13L7 7L13 7L13 2" stroke="#cfa25b" stroke-width=".7" opacity=".35"/><circle cx="2" cy="2" r="2" fill="#cfa25b" opacity=".5"/></svg>
+      <svg class="co bl" viewBox="0 0 28 28" fill="none"><path d="M2 26L2 2L26 2" stroke="#cfa25b" stroke-width="1" opacity=".6"/><path d="M2 13L7 13L7 7L13 7L13 2" stroke="#cfa25b" stroke-width=".7" opacity=".35"/><circle cx="2" cy="2" r="2" fill="#cfa25b" opacity=".5"/></svg>
+      <svg class="co br" viewBox="0 0 28 28" fill="none"><path d="M2 26L2 2L26 2" stroke="#cfa25b" stroke-width="1" opacity=".6"/><path d="M2 13L7 13L7 7L13 7L13 2" stroke="#cfa25b" stroke-width=".7" opacity=".35"/><circle cx="2" cy="2" r="2" fill="#cfa25b" opacity=".5"/></svg>
+
+      <div class="f-seal-panel" id="fSeal">
+        <svg id="sealSvg" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="55" cy="55" r="52" stroke="#cfa25b" stroke-width="1"   opacity=".65"/>
+          <circle cx="55" cy="55" r="47" stroke="#cfa25b" stroke-width=".5"  opacity=".35"/>
+          <circle cx="55" cy="55" r="40" stroke="#cfa25b" stroke-width="1"   opacity=".45"/>
+          <circle cx="55" cy="3"   r="2"  fill="#cfa25b" opacity=".45"/>
+          <circle cx="55" cy="107" r="2"  fill="#cfa25b" opacity=".45"/>
+          <circle cx="3"  cy="55"  r="2"  fill="#cfa25b" opacity=".45"/>
+          <circle cx="107" cy="55" r="2"  fill="#cfa25b" opacity=".45"/>
+          <circle cx="16" cy="16"  r="1.5" fill="#cfa25b" opacity=".35"/>
+          <circle cx="94" cy="16"  r="1.5" fill="#cfa25b" opacity=".35"/>
+          <circle cx="16" cy="94"  r="1.5" fill="#cfa25b" opacity=".35"/>
+          <circle cx="94" cy="94"  r="1.5" fill="#cfa25b" opacity=".35"/>
+          <line x1="55" y1="22" x2="55" y2="80" stroke="#cfa25b" stroke-width="1.5" opacity=".8"/>
+          <line x1="30" y1="30" x2="80" y2="30" stroke="#cfa25b" stroke-width="1.5" opacity=".8"/>
+          <line x1="55" y1="30" x2="33" y2="50" stroke="#cfa25b" stroke-width="1"   opacity=".7"/>
+          <line x1="55" y1="30" x2="77" y2="50" stroke="#cfa25b" stroke-width="1"   opacity=".7"/>
+          <path d="M21 53 Q33 46 45 53 Q33 60 21 53 Z" fill="#cfa25b" fill-opacity=".25" stroke="#cfa25b" stroke-width=".8"/>
+          <path d="M65 53 Q77 46 89 53 Q77 60 65 53 Z" fill="#cfa25b" fill-opacity=".25" stroke="#cfa25b" stroke-width=".8"/>
+          <rect x="49" y="80" width="12" height="3" rx="1.5" fill="#cfa25b" opacity=".6"/>
+          <text x="55" y="68" text-anchor="middle" font-family="serif" font-size="6" fill="#cfa25b" opacity=".45">✦ ✦ ✦</text>
+          <path id="sArcT" d="M11 55 A44 44 0 0 1 99 55" fill="none"/>
+          <text font-family="Noto Naskh Arabic,serif" font-size="7" font-weight="600" fill="#cfa25b" opacity=".75">
+            <textPath href="#sArcT" startOffset="8%">مكتب الظفيري للمحاماة والاستشارات القانونية</textPath>
+          </text>
+          <path id="sArcB" d="M11 55 A44 44 0 0 0 99 55" fill="none"/>
+          <text font-family="Noto Naskh Arabic,serif" font-size="6.5" fill="#cfa25b" opacity=".6">
+            <textPath href="#sArcB" startOffset="10%">المملكة العربية السعودية • محامٍ معتمد</textPath>
+          </text>
+        </svg>
+        <div id="fSealLabel"></div>
+      </div>
+
+      <div class="f-divider" id="fDiv"></div>
+
+      <div class="f-contact" id="fContact">
+        <div id="fName">عبدالله بن مناور الظفيري</div>
+        <div id="fRole">محامٍ ومستشار قانوني</div>
+        <ul class="clist" id="clist">
+          <li>
+            <span dir="ltr">050 999 6192</span>
+            <a href="tel:+966509996192" class="cicon" id="ci0"><i class="fas fa-phone"></i></a>
+          </li>
+          <li>
+            <span dir="ltr" id="emailSpan">media@aldhafiri-law.com</span>
+            <a href="mailto:media@aldhafiri-law.com" class="cicon" id="ci1"><i class="fas fa-envelope"></i></a>
+          </li>
+          <li>
+            <span dir="ltr">+966 50 999 6192</span>
+            <a href="https://api.whatsapp.com/send/?phone=966509996192" class="cicon" id="ci2" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </li>
+          <li>
+            <span dir="ltr">aldhafiri-law.com</span>
+            <a href="https://aldhafiri-law.com" class="cicon" id="ci3" target="_blank"><i class="fas fa-globe"></i></a>
+          </li>
+        </ul>
+        <div class="f-social" id="fSocial">
+          <a href="https://x.com/dhafiri_law"                   target="_blank" class="sbtn"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.instagram.com/aldhafiri_lawfirm" target="_blank" class="sbtn"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@aldhafiri_lawfirm"   target="_blank" class="sbtn"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%D9%8A-11b63339a" target="_blank" class="sbtn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- BACK -->
+    <div class="face back" id="back">
+      <div class="b-band-t" id="bBT"></div>
+      <div class="b-band-b" id="bBB"></div>
+      <div class="b-line-t" id="bLT"></div>
+      <div class="b-line-b" id="bLB"></div>
+      <div class="b-frame"></div>
+      <i class="b-corner" id="bc1" style="top:18px;right:20px;">✦</i>
+      <i class="b-corner" id="bc2" style="top:18px;left:20px;">✦</i>
+      <i class="b-corner" id="bc3" style="bottom:18px;right:20px;">✦</i>
+      <i class="b-corner" id="bc4" style="bottom:18px;left:20px;">✦</i>
+      <div class="b-center">
+        <svg id="bSeal" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="70" cy="70" r="67" stroke="#cfa25b" stroke-width="1.5" opacity=".48"/>
+          <circle cx="70" cy="70" r="62" stroke="#cfa25b" stroke-width=".5"  opacity=".28"/>
+          <circle cx="70" cy="70" r="55" stroke="#cfa25b" stroke-width="1"   stroke-dasharray="4 3" opacity=".38"/>
+          <circle cx="70" cy="70" r="49" stroke="#cfa25b" stroke-width=".5"  opacity=".22"/>
+          <g opacity=".22"><polygon points="70,14 72.5,20 78,18 75.5,24 82,24 77.5,28 80,34 74,31 70,37 66,31 60,34 62.5,28 58,24 64.5,24 62,18 67.5,20" fill="#cfa25b"/></g>
+          <g opacity=".88">
+            <line x1="70" y1="27" x2="70" y2="94" stroke="#cfa25b" stroke-width="2" stroke-linecap="round"/>
+            <line x1="40" y1="37" x2="100" y2="37" stroke="#cfa25b" stroke-width="2" stroke-linecap="round"/>
+            <line x1="70" y1="37" x2="43" y2="63" stroke="#cfa25b" stroke-width="1.2"/>
+            <line x1="70" y1="37" x2="97" y2="63" stroke="#cfa25b" stroke-width="1.2"/>
+            <path d="M28 67 Q43 59 56 67 Q43 75 28 67 Z" stroke="#cfa25b" stroke-width="1.2" fill="#cfa25b" fill-opacity=".2"/>
+            <path d="M84 67 Q97 59 112 67 Q97 75 84 67 Z" stroke="#cfa25b" stroke-width="1.2" fill="#cfa25b" fill-opacity=".2"/>
+            <rect x="60" y="94" width="20" height="3.5" rx="1.5" fill="#cfa25b"/>
+            <line x1="54" y1="99" x2="86" y2="99" stroke="#cfa25b" stroke-width="1.5" stroke-linecap="round"/>
+          </g>
+          <text x="70" y="114" text-anchor="middle" font-family="Noto Naskh Arabic,serif" font-size="9" font-weight="700" fill="#00122e" opacity=".82">مكتب الظفيري للمحاماة</text>
+          <path id="bArcT" d="M13 70 A57 57 0 0 1 127 70" fill="none"/>
+          <text font-family="Noto Naskh Arabic,serif" font-size="8.5" font-weight="600" fill="#00122e" opacity=".68">
+            <textPath href="#bArcT" startOffset="4%">مستشار قانوني معتمد • المملكة العربية السعودية</textPath>
+          </text>
+        </svg>
+        <div id="bFirm" style="font-weight:700;color:var(--navy);text-align:center;margin-top:10px;">مكتب الظفيري للمحاماة والاستشارات القانونية</div>
+        <div id="bWeb" style="font-family:monospace;color:rgba(0,18,46,.5);letter-spacing:.08em;direction:ltr;margin-top:6px;font-size:10px;">www.aldhafiri-law.com</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<p class="hint">انقر على البطاقة للتقليب</p>
+
+<script>
+(function(){
+  var BREAK=560, DW=620, DH=340, MW=340, MH=580;
+
+  function desktop(s){
+    var W=DW*s, H=DH*s;
+    var sc=document.getElementById('card');
+    sc.style.width=W+'px'; sc.style.height=H+'px';
+
+    /* seal */
+    var fSeal=document.getElementById('fSeal');
+    fSeal.style.cssText='position:absolute;z-index:4;display:flex;flex-direction:column;align-items:center;left:'+(28*s)+'px;top:50%;transform:translateY(-50%);';
+    document.getElementById('sealSvg').style.cssText='width:'+(110*s)+'px;height:'+(110*s)+'px;display:block;';
+    var lbl=document.getElementById('fSealLabel');
+    lbl.textContent='مكتب الظفيري\nللمحاماة والاستشارات';
+    lbl.style.cssText='color:var(--gold);opacity:.75;text-align:center;line-height:1.55;font-weight:600;white-space:pre;font-size:'+(7.5*s)+'px;margin-top:'+(7*s)+'px;';
+
+    /* divider — vertical */
+    document.getElementById('fDiv').style.cssText='position:absolute;z-index:4;width:1px;left:'+(196*s)+'px;top:'+(30*s)+'px;bottom:'+(30*s)+'px;background:linear-gradient(to bottom,transparent,rgba(207,162,91,.35) 20%,rgba(207,162,91,.35) 80%,transparent);';
+
+    /* contact */
+    var fc=document.getElementById('fContact');
+    fc.style.cssText='position:absolute;z-index:4;display:flex;flex-direction:column;text-align:right;right:'+(26*s)+'px;left:'+(210*s)+'px;top:50%;transform:translateY(-50%);';
+
+    var fn=document.getElementById('fName');
+    fn.style.cssText='font-weight:700;color:#fff;line-height:1.3;font-size:'+(17*s)+'px;margin-bottom:'+(4*s)+'px;';
+
+    var fr=document.getElementById('fRole');
+    fr.style.cssText='font-size:'+(10*s)+'px;color:var(--gold);letter-spacing:.04em;margin-bottom:'+(13*s)+'px;padding-bottom:'+(12*s)+'px;border-bottom:1px solid rgba(207,162,91,.25);position:relative;';
+
+    document.getElementById('clist').style.cssText='list-style:none;display:flex;flex-direction:column;gap:'+(7*s)+'px;margin-bottom:'+(12*s)+'px;';
+
+    q('.cicon').forEach(function(el){ el.style.cssText='width:'+(25*s)+'px;height:'+(25*s)+'px;border-radius:50%;background:rgba(207,162,91,.12);border:.5px solid rgba(207,162,91,.32);display:flex;align-items:center;justify-content:center;flex-shrink:0;'; });
+    q('.cicon i').forEach(function(el){ el.style.fontSize=(10.5*s)+'px'; });
+    q('#clist span, #clist a').forEach(function(el){ if(!el.classList.contains('cicon')) el.style.fontSize=(11*s)+'px'; });
+
+    var fs=document.getElementById('fSocial');
+        q('.sbtn i').forEach(function(el){ el.style.fontSize=(10*s)+'px'; });
+
+    fs.style.cssText='display:flex;justify-content:flex-end;gap:'+(7*s)+'px;';
+    q('.sbtn').forEach(function(el){ el.style.cssText='border-radius:50%;width:'+(24*s)+'px;height:'+(24*s)+'px;border:.5px solid rgba(207,162,91,.25);display:flex;align-items:center;justify-content:center;color:rgba(207,162,91,.6);text-decoration:none;font-size:'+(8*s)+'px;'; });
+
+    backScale(s, 56*s, 132*s, 14.5*s, 12*s);
+  }
+
+  function mobile(s){
+    var W=MW*s, H=MH*s;
+    var sc=document.getElementById('card');
+    sc.style.width=W+'px'; sc.style.height=H+'px';
+
+    /* seal — top center */
+    var fSeal=document.getElementById('fSeal');
+    fSeal.style.cssText='position:absolute;z-index:4;display:flex;flex-direction:column;align-items:center;top:'+(26*s)+'px;left:50%;transform:translateX(-50%);';
+    document.getElementById('sealSvg').style.cssText='width:'+(118*s)+'px;height:'+(118*s)+'px;display:block;';
+    var lbl=document.getElementById('fSealLabel');
+    lbl.textContent='مكتب الظفيري للمحاماة والاستشارات';
+    lbl.style.cssText='color:var(--gold);opacity:.75;text-align:center;line-height:1.55;font-weight:600;font-size:'+(8*s)+'px;margin-top:'+(6*s)+'px;';
+
+    /* divider — horizontal */
+    document.getElementById('fDiv').style.cssText='position:absolute;z-index:4;height:1px;left:'+(22*s)+'px;right:'+(22*s)+'px;top:'+(208*s)+'px;background:linear-gradient(to right,transparent,rgba(207,162,91,.35) 20%,rgba(207,162,91,.35) 80%,transparent);';
+
+    /* contact — below divider */
+    var fc=document.getElementById('fContact');
+    fc.style.cssText='position:absolute;z-index:4;display:flex;flex-direction:column;text-align:center;right:'+(22*s)+'px;left:'+(22*s)+'px;top:'+(218*s)+'px;align-items:center;';
+
+    var fn=document.getElementById('fName');
+    fn.style.cssText='font-weight:700;color:#fff;line-height:1.3;font-size:'+(18*s)+'px;margin-bottom:'+(4*s)+'px;text-align:center;';
+
+    var fr=document.getElementById('fRole');
+    fr.style.cssText='font-size:'+(11*s)+'px;color:var(--gold);letter-spacing:.04em;margin-bottom:'+(14*s)+'px;padding-bottom:'+(12*s)+'px;border-bottom:1px solid rgba(207,162,91,.25);position:relative;width:100%;text-align:center;';
+
+    document.getElementById('clist').style.cssText='list-style:none;display:flex;flex-direction:column;gap:'+(10*s)+'px;margin-bottom:'+(16*s)+'px;width:100%;';
+    q('.clist li').forEach(function(el){ el.style.cssText='display:flex;align-items:center;justify-content:flex-end;gap:'+(10*s)+'px;direction:rtl;'; });
+
+    q('.cicon').forEach(function(el){ el.style.cssText='width:'+(26*s)+'px;height:'+(26*s)+'px;border-radius:50%;background:rgba(207,162,91,.12);border:.5px solid rgba(207,162,91,.32);display:flex;align-items:center;justify-content:center;flex-shrink:0;'; });
+    q('.cicon i').forEach(function(el){ el.style.fontSize=(10*s)+'px'; });
+    q('#clist span, #clist a').forEach(function(el){ if(!el.classList.contains('cicon')) el.style.fontSize=(10*s)+'px'; });
+
+    var fs=document.getElementById('fSocial');
+    fs.style.cssText='display:flex;justify-content:center;gap:'+(11*s)+'px;';
+    q('.sbtn').forEach(function(el){ el.style.cssText='border-radius:50%;width:'+(28*s)+'px;height:'+(28*s)+'px;border:.5px solid rgba(207,162,91,.25);display:flex;align-items:center;justify-content:center;color:rgba(207,162,91,.6);text-decoration:none;font-size:'+(10*s)+'px;'; });
+
+    backScale(s, 66*s, 148*s, 12*s, 10*s);
+  }
+
+  function backScale(s, bandH, sealW, firmFs, webFs){
+    document.getElementById('bSeal').style.cssText='width:'+sealW+'px;height:'+sealW+'px;';
+    document.getElementById('bBT').style.height=bandH+'px';
+    document.getElementById('bBB').style.height=bandH+'px';
+    document.getElementById('bLT').style.top=bandH+'px';
+    document.getElementById('bLB').style.bottom=bandH+'px';
+    document.getElementById('bFirm').style.fontSize=firmFs+'px';
+    document.getElementById('bWeb').style.fontSize=webFs+'px';
+    ['bc1','bc2','bc3','bc4'].forEach(function(id){ document.getElementById(id).style.fontSize=(18*s)+'px'; });
+  }
+
+  function q(sel){ return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+
+  function layout(){
+    var vw=window.innerWidth;
+    if(vw < BREAK){
+      var avail=vw-32;
+      mobile(Math.min(1, avail/MW));
+    } else {
+      var avail2=Math.min(vw-40, DW);
+      desktop(avail2/DW);
+    }
+  }
+
+  layout();
+  window.addEventListener('resize', layout);
+})();
+</script>
+</body>
+</html>

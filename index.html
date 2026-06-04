@@ -1,144 +1,575 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/icomoon/style.css?v=1.3">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/top-bar-notification.css?v=1770997477">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/gallery.css?v=1773264744">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/form.css?v=1769506754">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/user-page-extra.css?v=1773282399">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/qr-code.css?v=1769506759">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/share.css?v=1772800631">
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/styles/qa.css?v=1771002181">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Primary Meta Tags -->
-    <title>عبدالله بن مناور الظفيري | محامي ومستشار قانوني معتمد في السعودية</title>
-    <meta name="title" content="عبدالله بن مناور الظفيري | محامي ومستشار قانوني معتمد في السعودية">
-    <meta name="description" content="البطاقة الرقمية للمحامي عبدالله بن مناور الظفيري. نقدم استشارات قانونية وشرعية متخصصة في القضايا الجزائية، التجارية، والأحوال الشخصية في المملكة العربية السعودية.">
-    <meta name="keywords" content="محامي, مستشار قانوني, عبدالله الظفيري, قانون سعودي, استشارات قانونية, قضايا تجارية, محامي الرياض">
-    <meta name="author" content="عبدالله بن مناور الظفيري">
-    <link rel="canonical" href="https://aldhafiri-law.com">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://aldhafiri-law.com">
-    <meta property="og:title" content="عبدالله بن مناور الظفيري | محامي ومستشار قانوني">
-    <meta property="og:description" content="البطاقة الرقمية الرسمية للمحامي عبدالله بن مناور الظفيري. تواصل معنا للاستشارات القانونية والشرعية.">
-    <meta property="og:image" content="banner-seo.jpg">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://aldhafiri-law.com">
-    <meta property="twitter:title" content="عبدالله بن مناور الظفيري | محامي ومستشار قانوني">
-    <meta property="twitter:description" content="البطاقة الرقمية الرسمية للمحامي عبدالله بن مناور الظفيري. تواصل معنا للاستشارات القانونية والشرعية.">
-    <meta property="twitter:image" content="banner-seo.jpg">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="logo.png">
-
-    <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Attorney",
-      "name": "عبدالله بن مناور الظفيري",
-      "image": "person.jpg",
-      "url": "https://aldhafiri-law.com",
-      "telephone": "+966509996192",
-      "email": "media@aldhafiri-law.com",
-      "jobTitle": "المحامي والمستشار القانوني",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "الرياض",
-        "addressCountry": "SA"
-      },
-      "sameAs": [
-        "https://x.com/dhafiri_law",
-        "https://www.instagram.com/aldhafiri_lawfirm",
-        "https://www.tiktok.com/@aldhafiri_lawfirm",
-        "https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%D9%8A-11b63339a"
-      ]
+<!-- Load custom fonts CSS (always loaded) -->
+<link rel="stylesheet" href="https://www.linkin1.com/linkinbio/public/actions/design/fonts/custom-fonts.css?v=1.3">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" type="image/x-icon" href="https://www.linkin1.com/linkinbio/images/assets/favicon.ico">
+<style>
+    .ragad-portfolio-wrapper {
+        /* CSS Variables for live preview */
+        --background-color: #F3F3F3;
+        --verified-badge-position: before;
+        --gradient-start-color: #e8e8e8;
+        --gradient-end-color: #c6c6c6;
+        --page-description-line-height: 1.9;
+        --background-image-url: url('https://www.linkin1.com/linkinbio/uploads/1402/background-image/bg_69188e1721e541.02360395.webp');
+        --background-blur: 0px;
+        --background-youtube-url: "";
+        --background-video-url: "";
+        --font-type: 'GE-SS-Two', sans-serif;
+        --text-color: #483214;
+        --description-color: #684924;
+        --button-color: #b18a56b5;
+        --button-text-color: #483214;
+        --button-radius: 16px;
+        --button-main-border: 0px;
+        --button-border-color: #ffffff;
+        --button-main-hover-bg: #b18a567c;
+        --button-main-hover-color: #483214;
+        --button-main-hover-border-thickness: 0px;
+        --button-main-hover-border-color: #ffffff;
+        --social-button-bg-color: #ffffff66;
+        --social-icon-color: #956d3e;
+        --social-icons-border: 0px;
+        --social-button-border-color: #ffffff;
+        --social-button-radius: 8px;
+        --social-icons-hover-bg: #ffffff33;
+        --social-icons-hover-color: #73552e;
+        --social-button-hover-border-thickness: 0px;
+        --social-button-hover-border-color: #FFFFFF;
+        --profile-image-radius: 50%;
+        --button-shadow-offset-x: 0px;
+        --button-shadow-offset-y: 5px;
+        --button-shadow-blur: 6px;
+        --button-shadow-spread: 0px;
+        --button-shadow-color: rgba(0, 0, 0, 0.13);
+        --profile-shadow-offset-x: 0px;
+        --profile-shadow-offset-y: 4px;
+        --profile-shadow-blur: 4px;
+        --profile-shadow-spread: 0px;
+        --profile-shadow-color: rgba(0, 0, 0, 0.1);
+        --page-title-font-size: 25px;
+        --page-title-margin: 0px;
+        --page-title-padding: 0px;
+        --page-title-top-margin: 28px;
+        --page-description-font-size: 15px;
+        --page-description-margin: 0px;
+        --page-description-padding: 15px;
+        --page-description-bottom-margin: -5px;
+        --social-icon-font-size: 24px;
+        --icon-container-icon-font-size: 21px;
+        --button-text-font-size: 16px;
+        --button-main-padding-vertical: 10px;
     }
-    </script>
 
-    <!-- Icons & Fonts -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
 
-<body>
+    .ragad-portfolio-wrapper {
+        min-height: 100vh;
+        font-family: var(--font-type) !important;
+        color: var(--text-color) !important;
+    }
 
-    <div class="landing-container">
-        <!-- Hero Section -->
-        <header class="hero-section">
-            <img src="banner.jpg" alt="Law Firm Banner" class="banner-bg">
-            <div class="profile-wrapper">
-                <img src="person.jpg" alt="عبدالله بن مناور الظفيري" class="profile-img">
-                <div class="info-content">
-                    <h1 class="name">عبدالله بن مناور الظفيري</h1>
-                    <p class="title">المحامي والمستشار القانوني</p>
-                </div>
-            </div>
-        </header>
+    .ragad-portfolio-wrapper *:not(i):not([class*="fa-"]):not(.fa):not(.fas):not(.fab) {
+        font-family: var(--font-type) !important;
+    }
 
-        <!-- Quick Action Buttons -->
-        <div class="action-grid">
-            <a href="https://api.whatsapp.com/send/?phone=966509996192" target="_blank" class="action-btn">
-                <i class="fab fa-whatsapp"></i>
-                <span>واتساب</span>
+    .qr-code-container,
+    .desktop-only {
+        display: none;
+    }
+
+    body.has-top-notification,
+    html.has-top-notification-loading body {
+        padding-top: 0px !important;
+        margin-top: 0 !important;
+    }
+
+    .image-background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        background-image: url('/justice-scale-mob.jpg');
+        /* background-image: url('https://assets.nicepagecdn.com/13a8c0f7/6649815/images/o.jpeg'); */
+        background-size: cover;
+        background-position: bottom;
+        background-repeat: no-repeat;
+    }
+
+    .container h1,
+    .container h2,
+    .container h3,
+    .container h4,
+    .container h5,
+    .container h6 {
+        color: var(--text-color);
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        text-align: center;
+        padding: 60px 0;
+        overflow-wrap: break-word;
+        box-sizing: border-box;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 20px;
+    }
+
+    li {
+        margin-bottom: -5px;
+    }
+
+    .button-main,
+    .button-main:hover {
+        border: none !important;
+    }
+
+    /* Ensure smooth transitions for borders */
+    .button-main {
+        border: var(--button-main-hover-border-thickness) solid transparent !important;
+    }
+
+    .social-button {
+        border: var(--social-button-hover-border-thickness) solid transparent !important;
+    }
+
+    .button-main {
+        border: var(--button-main-border) solid var(--button-border-color) !important;
+    }
+
+    .button-main {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+        /* Fixed height for consistent button size */
+        min-height: 35px;
+        /* Dynamic padding */
+        padding: var(--button-main-padding-vertical) 0;
+        color: var(--button-text-color);
+        text-decoration: none;
+        border-radius: var(--button-radius);
+        background: var(--button-color);
+        border: 0;
+        box-shadow: var(--button-shadow-offset-x) var(--button-shadow-offset-y) var(--button-shadow-blur) var(--button-shadow-spread) var(--button-shadow-color);
+        position: relative;
+        transition: background 0.3s, color 0.3s, transform 0.3s, border-color 0.3s;
+    }
+
+    .button-main:hover {
+        background: var(--button-main-hover-bg) !important;
+        color: var(--button-main-hover-color) !important;
+        transform: translateY(-1px) scale(1.01) !important;
+        border: 0 !important;
+    }
+
+    .button-main .icon-container {
+        position: absolute;
+        top: 50%;
+        right: 27px;
+        transform: translateY(-50%);
+        display: flex;
+        justify-content: center;
+        width: 1.5rem;
+    }
+
+    .button-main .icon-container i {
+        font-size: var(--icon-container-icon-font-size);
+    }
+
+    .button-main .overflow-wrap {
+        padding-right: 55px;
+        padding-left: 35px;
+        word-break: break-word;
+        font-size: var(--button-text-font-size);
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px 0 20px;
+        flex-wrap: wrap;
+    }
+
+    .social-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: var(--social-icon-font-size);
+        background: var(--social-button-bg-color);
+        color: var(--social-icon-color);
+        border-radius: var(--social-button-radius);
+        margin: 4px;
+        height: 45px;
+        width: 45px;
+        text-decoration: none;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: var(--social-icons-border) solid var(--social-button-border-color);
+    }
+
+    .social-button::before {
+        content: '';
+        position: absolute;
+        top: -1px;
+        left: -1px;
+        right: -1px;
+        bottom: -1px;
+        border-radius: var(--social-button-radius);
+        border: var(--social-button-hover-border-thickness) solid var(--social-button-hover-border-color);
+        opacity: 0;
+        transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .social-button:hover {
+        background: var(--social-icons-hover-bg);
+        color: var(--social-icons-hover-color);
+        transform: translateY(-1px) scale(1.02);
+        border-color: transparent !important;
+    }
+
+    .social-button:hover::before {
+        opacity: 1;
+    }
+
+    .social-button:hover {
+        border-color: transparent !important;
+    }
+
+    .profile-pic {
+        border-radius: var(--profile-image-radius);
+        max-width: 180px;
+        width: 100%;
+        height: auto;
+        box-shadow: var(--profile-shadow-offset-x) var(--profile-shadow-offset-y) var(--profile-shadow-blur) var(--profile-shadow-spread) var(--profile-shadow-color);
+        margin-top: 0;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        background: #856941b0;
+    }
+
+    .page-title h1 {
+        color: var(--text-color);
+        font-size: var(--page-title-font-size);
+        margin-bottom: var(--page-title-margin);
+        margin-top: var(--page-title-top-margin);
+        padding: var(--page-title-padding);
+    }
+
+    .verified-badge {
+        width: var(--verified-badge-size);
+        height: calc(var(--verified-badge-size) * 1.3);
+        display: inline-block;
+        vertical-align: middle;
+        position: relative;
+        top: var(--verified-badge-vertical-position);
+        margin-left: var(--verified-badge-horizontal-position);
+        margin-right: var(--verified-badge-horizontal-position);
+    }
+
+    #verified_badge_container img {
+        width: var(--verified-badge-size) !important;
+        height: calc(var(--verified-badge-size) * 1.3) !important;
+    }
+
+    .page-title h1 .badge-before {
+        order: -1;
+    }
+
+    .page-title h1 .badge-after {
+        order: 1;
+    }
+
+    .page-title h1 {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .page-description p {
+        font-size: var(--page-description-font-size);
+        color: var(--description-color);
+        margin: var(--page-description-margin);
+        margin-bottom: var(--page-description-bottom-margin);
+        padding: var(--page-description-padding);
+        line-height: var(--page-description-line-height);
+    }
+
+    .button-main.card-button {
+        width: 520px !important;
+    }
+
+    .flex {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* Media Queries */
+    @media (min-width: 601px) {
+        .container {
+            padding: 90px 0;
+        }
+
+        .button-main {
+            width: 520px;
+        }
+
+        .image-background {
+            background-image: url('https://assets.nicepagecdn.com/13a8c0f7/6649815/images/justice-scale1.png');
+        }
+    }
+
+    @media (max-width: 600px) {
+        .profile-pic {
+            max-width: 170px;
+            margin: 0px auto 0;
+        }
+
+        .container {
+            max-width: 100%;
+            padding: 90px 15px;
+            box-sizing: border-box;
+        }
+
+        .button-main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-title {
+            margin-bottom: -5px;
+        }
+
+        .page-title h1,
+        .page-description p {
+            color: #9f7e53 !important;
+            backdrop-filter: blur(0px);
+        }
+
+        .social-button {
+            background-color: #ffffffd4 !important;
+        }
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .logo-container img {
+        cursor: pointer;
+        margin-bottom: 18px;
+        position: relative;
+    }
+
+    .footer-svg {
+        cursor: pointer;
+        width: 260px;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .button-main.card-button {
+        max-width: 100%;
+    }
+
+    /* Custom CSS */
+</style>
+<style>
+    @font-face {
+        font-family: 'GE-SS-Two';
+        src: url(data:font/woff2;charset=utf-8;base64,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) format('woff2');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+</style>
+<style>
+    /* Ensure the fixed background is constrained if needed, though position:fixed behaves relative to viewport */
+    /* Removed redundant .image-background rule */
+</style>
+<div class="ragad-portfolio-wrapper" dir="rtl" lang="ar">
+
+
+    <div class="image-background"></div>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+
+    <div class="container">
+        <div class="profile-pic-container"
+            style="max-width: 180px; height: 180px; margin: 0 auto; transform: scale(1.5); margin-bottom: 70px;">
+            <img src="https://assets.nicepagecdn.com/13a8c0f7/6649815/images/t.png" alt="Profile Picture"
+                class="profile-pic">
+        </div>
+        <div class="page-title">
+            <h1 style="
+        white-space: normal;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 100%;
+        position: relative;
+    ">
+                <span style="position: relative; display: inline-block;">
+                    <img src="https://www.linkin1.com/linkinbio/images/assets/verified-badge.svg" alt="Verified Badge"
+                        class="verified-badge" style="
+            width: 18px;
+            height: 24px;
+            display: inline-block;
+            vertical-align: middle;
+            margin: 0 1px;
+         " onmouseover="this.parentElement.querySelector('.badge-tooltip').style.visibility='visible'"
+                        onmouseout="this.parentElement.querySelector('.badge-tooltip').style.visibility='hidden'"
+                        ontouchstart="this.parentElement.querySelector('.badge-tooltip').style.visibility='visible'"
+                        ontouchend="setTimeout(() => this.parentElement.querySelector('.badge-tooltip').style.visibility='hidden', 2000)" /><span
+                        class="badge-tooltip" style="
+        visibility: hidden;
+        background-color: #000;
+        color: #fff;
+        text-align: center;
+        padding: 4px 6px;
+        border-radius: 3px;
+        position: absolute;
+        bottom: 100%;
+        left: 50%;
+        transform: translateX(-70%);
+        margin-bottom: -2px;
+        font-size: 0.5rem;
+        white-space: nowrap;
+        z-index: 9999;
+        pointer-events: none;
+    ">تم التحقق من النشاط التجاري</span>
+                </span>
+                عبد الله بن مناور الظفيري
+            </h1>
+        </div>
+        <div class="page-description">
+            <p>محامي ومستشار قانوني | المدير العام</p>
+        </div>
+        <!-- Social Icons -->
+        <!-- Links Content -->
+        <div class="social-icons">
+            <a class="social-button" href="https://x.com/dhafiri_law" target="_blank" title="اكس">
+                <i class="fab fa-x-twitter"></i>
             </a>
-            <a href="tel:0509996192" class="action-btn">
-                <i class="fas fa-phone"></i>
-                <span>اتصال</span>
+            <a class="social-button" href="https://www.instagram.com/aldhafiri_lawfirm" target="_blank"
+                title="انستقرام">
+                <i class="fab fa-instagram"></i>
             </a>
-            <a href="mailto:media@aldhafiri-law.com" class="action-btn">
-                <i class="fas fa-envelope"></i>
-                <span>ايميل</span>
+            <a class="social-button" href="https://www.tiktok.com/@aldhafiri_lawfirm" target="_blank" title="تيك توك">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a class="social-button"
+                href="https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%D9%8A-11b63339a"
+                target="_blank" title="لينكد ان">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a class="social-button" href="https://aldhafiri-law.com" target="_blank" title="الموقع الإلكتروني">
+                <i class="fas fa-globe"></i>
             </a>
         </div>
 
-        <!-- About Section -->
-        <section class="section-card">
-            <h2 class="section-title">نبذة عن المكتب</h2>
-            <p class="about-text">
-                نقدم استشارات قانونية وشرعية متخصصة في المملكة العربية السعودية، تشمل القضايا الجزائية، الحقوقية،
-                التجارية، الأحوال الشخصية، الإدارية والعمالية، بخبرة رائدة تضمن حماية حقوقكم.
-            </p>
-        </section>
 
-        <!-- Main Links List -->
-        <div class="links-list">
-            <div class="sites-wrapper">
-                <a href="https://aldhafiri-law.com" target="_blank" class="link-item">
-                    <i class="fas fa-globe"></i>
-                    <span>الموقع الإلكتروني</span>
-                    <i class="fas fa-chevron-left chevron"></i>
-                </a>
+        <div id="links-content">
+            <ul>
+                <li><a class="button-main" href="tel:+966509996192" target="_blank" data-link-id="21706">
+                        <div class="icon-container"><i class="fas fa-phone"></i></div><span
+                            class="overflow-wrap">اتصال</span>
+                    </a>
+                </li>
+                <li><a class="button-main" href="mailto:media@aldhafiri-law.com" target="_blank" data-link-id="21707">
+                        <div class="icon-container"><i class="fa-envelope fas"></i></div><span
+                            class="overflow-wrap">ايميل</span>
+                    </a>
+                </li>
+                <li><a class="button-main" href="https://api.whatsapp.com/send/?phone=966509996192" target="_blank"
+                        data-link-id="21707">
+                        <div class="icon-container"><i class="fa-whatsapp fab"></i></div><span
+                            class="overflow-wrap">واتساب</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="button-main" href="https://aldhafiri-law.com/Home/ContactUs">
+                        <div class="icon-container-left"><i class="fa-solid fa-up-right-from-square"></i></div>
+                        <div class="icon-container"><i class="far fa-file-alt"></i></div><span
+                            class="overflow-wrap">اطلب استشـارة</span>
+                    </a>
 
-                <a href="https://www.linkedin.com/in/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B8%D9%81%D9%8A%D8%B1%D9%8A-11b63339a"
-                    target="_blank" class="link-item">
-                    <i class="fab fa-linkedin-in"></i>
-                    <span>لينكد إن</span>
-                    <i class="fas fa-chevron-left chevron"></i>
-                </a>
-            </div>
+                </li>
+                <li>
+                    <a class="button-main card-button" href="https://maps.app.goo.gl/xmViv4iFPt7i7hRLA" target="_blank"
+                        data-link-id="21708">
+                        <div class="card-content">
+                            <div class="card-title">موقع المكتب</div>
+                            <div class="card-description">الرياض - حي العليا - عمائر السيركون</div>
+                            <div class="flex"><i class="fa-solid fa-clock"></i> <span class="status-text">يوميًا من 8
+                                    صباحا ل 10
+                                    مساءًا</span></div>
+                        </div>
+                        <div class="card-icon-container"><i class="fa-solid fa-location-dot"></i></div>
+                    </a>
+                </li>
 
-            <!-- Social Media Icon Row -->
-            <div class="social-row">
-                <a href="https://x.com/dhafiri_law" target="_blank" class="social-link" title="X (Twitter)">
-                    <i class="fab fa-x-twitter"></i>
-                </a>
-                <a href="https://www.instagram.com/aldhafiri_lawfirm" target="_blank" class="social-link"
-                    title="Instagram">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://www.tiktok.com/@aldhafiri_lawfirm" target="_blank" class="social-link" title="TikTok">
-                    <i class="fab fa-tiktok"></i>
-                </a>
-            </div>
+
+                <li>
+                    <div class="user-page-break" style="max-width: 520px; margin: 25px auto; text-align: center;">
+                        <div class="page-break-svg-wrapper" style="width: 100%;"><svg xmlns="http://www.w3.org/2000/svg"
+                                xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px"
+                                viewBox="0 0 600 45" style="enable-background:new 0 0 600 45;" xml:space="preserve">
+                                <g>
+                                    <path fill="currentColor"
+                                        d="M299.7,18.5c-1.4,0-2.8-0.9-3.4-2.3c-0.7-1.6-0.7-3.3,0-4.9c0.9-1.8,2.9-2.6,4.6-2.1c1,0.3,1.8,1,2.3,1.9   c0.7,1.3,0.7,3,0.2,4.4c-0.2,0.8-0.7,1.5-1.3,2c-0.6,0.6-1.4,0.9-2.3,0.9C299.9,18.5,299.8,18.5,299.7,18.5z">
+                                    </path>
+                                    <path fill="currentColor"
+                                        d="M300.6,35.4c-0.2-0.3-0.5-0.5-0.7-0.7c-0.2-0.2-0.5-0.4-0.7-0.6c-0.6-0.5-1.2-1-1.8-1.5c-1.3-1.2-2.6-2.4-3.9-3.5   c-1.5-1.3-3-2.6-4.4-3.9c-1.9-1.8-3.9-3.5-5.8-5.4c0,0,0.1,0.1,0.1,0.1c-0.8-0.7-1.5-1.5-2.2-2.2c-1-1.1-2.1-2.2-3.1-3.3   c-0.9-1-1.8-1.9-2.6-2.9c-0.7-0.7-1.4-1.5-2.1-2.3c2.2,0,4.4,0,6.6,0c0,0,0,0.1,0,0.1c0.3,0.5,0.7,0.9,1,1.3   c1.4,1.7,2.8,3.3,4.3,4.9c2.5,2.6,5.1,5.2,7.7,7.6c0.8,0.8,1.7,1.6,2.5,2.3c0.3,0.3,0.7,0.7,1,1c0.4,0.3,0.7,0.7,1.1,1   c0.3,0.2,0.6,0.3,0.8,0.3c0.4,0,0.8-0.2,1-0.6c0.4-0.6,0.4-1.4-0.1-1.9c-0.4-0.5-1-0.9-1.4-1.4c-0.5-0.4-0.9-0.9-1.4-1.3   c-1.2-1.1-2.3-2.2-3.5-3.4c0,0,0,0,0,0c-2.5-2.4-4.9-4.9-7.2-7.4c-0.7-0.7-1.3-1.4-2-2.1c-0.4-0.5-0.8-0.9-1.2-1.4   c-0.3-0.3-0.6-0.6-1-0.9c-0.1-0.6-0.6-1.1-1.2-1.1c-4.3,0-8.5,0.1-12.8,0.1c-4.9,0-9.7,0-14.6,0c-4.5,0-8.9,0.1-13.4,0.1   c-5.2,0-10.4,0.1-15.6,0.1c-2.8,0-5.6,0-8.3,0c-2.7,0-5.5,0-8.2,0c-11.2,0-22.4,0.1-33.7,0.2C168.5,7,163,7,157.4,7   c-5.3,0-10.7,0.1-16,0.1c-11.2,0.1-22.3,0.2-33.5,0.4C97.2,7.6,86.4,7.7,75.5,7.8C64.7,7.9,53.9,8,43,8.1   c-5.3,0.1-10.6,0.2-15.8,0.2c-2.4,0-4.8,0.1-7.2,0.2c-0.8,0-1.6,0-2.4,0.1c-0.2,0-0.4,0.1-0.5,0.1c-0.2,0-0.4,0.1-0.5,0.2   c-2.1,1.3-4.1,2.7-6.1,4.2c0,0,0.1-0.1,0.1-0.1c-1,0.7-1.9,1.5-2.9,2.2c0,0,0,0,0,0c0,0,0,0,0,0h0c-1.1,0.8-2.2,1.6-3.3,2.4   c-0.5,0.4-1,0.7-1.6,1.1c-0.3,0.2-0.5,0.4-0.8,0.6c0,0,0,0,0,0c0,0,0,0,0,0c-0.3,0.3-0.5,0.8-0.3,1.3c0.2,0.4,0.5,0.7,0.9,0.7   c0.1,0,0.1,0,0.1,0c0.2,0,0.4-0.1,0.6-0.2c0.4-0.2,0.8-0.5,1.2-0.7c0.9-0.6,1.8-1.2,2.7-1.8c3.5-2.3,6.9-4.9,10.5-7.1   c0,0,0.1-0.1,0.1-0.1c0.1,0,0.3,0,0.4,0c1.6,0.1,3.3,0.1,4.9,0.1c0.5,0,0.9,0,1.4,0c-0.2,0.1-0.3,0.2-0.5,0.4c0,0,0.1-0.1,0.1-0.1   c-0.2,0.2-0.4,0.3-0.7,0.5c0,0,0.1-0.1,0.1-0.1c-1.4,1-2.8,2.1-4.2,3.1c-2.3,1.6-4.5,3.3-6.7,5c0,0,0,0,0,0c-1.4,1-2.8,2-4.2,3   c-1.3,0.9-2.7,1.9-4,2.8c-1,0.7-2,1.4-3.1,2.2c-0.3,0.2-0.6,0.4-0.9,0.7c-0.1,0.1-0.2,0.2-0.3,0.3c-0.1,0.1-0.1,0.2-0.2,0.4   c0,0.1,0,0.2,0,0.3c0,0,0,0,0,0c0,0.4,0.2,0.8,0.5,0.9c0.2,0.1,0.3,0.1,0.5,0.1c0.1,0,0.2,0,0.3,0c0.3-0.1,0.7-0.3,1-0.5   c1-0.6,2.1-1.3,3.1-2c2.8-2,5.7-4,8.5-6.1c2.9-2.1,5.8-4.4,8.7-6.5c1.7-1.3,3.4-2.6,5.2-3.9c0,0,0,0-0.1,0c0.1-0.1,0.2-0.2,0.4-0.3   c0.1-0.1,0.2-0.2,0.3-0.3c0.4,0,0.7,0,1.1,0c1.9,0,3.9,0,5.9,0c1.3,0,2.5,0,3.8,0c-1.5,1.2-2.9,2.4-4.4,3.5c-3.2,2.5-6.3,5-9.5,7.4   c0,0,0.1-0.1,0.1-0.1c-0.1,0.1-0.2,0.1-0.3,0.2c-2,1.5-4,2.9-6,4.4c-1.9,1.4-3.8,2.7-5.7,4c-2.2,1.6-4.5,3.2-6.7,4.8   c-0.7,0.5-1.4,1-2.1,1.6c-0.4,0.3-0.9,0.8-1,1.4c0,0.6,0.3,1.2,1,1.2c0,0,0,0,0,0c0.4,0,0.7-0.2,1-0.5c1.6-1.1,3.2-2.2,4.8-3.3   c2.1-1.4,4.2-2.8,6.3-4.3c1.9-1.3,3.7-2.6,5.6-3.9c2-1.4,4-2.9,6-4.4c2.9-2.2,5.8-4.5,8.7-6.8c1.7-1.4,3.4-2.7,5.1-4.2   c0.3-0.2,0.4-0.6,0.5-1c0.3,0,0.6,0,0.9,0c2.8,0,5.6,0,8.4,0c5.3,0,10.5-0.1,15.8-0.1c5.6,0,11.3-0.1,16.9-0.1   c5.1-0.1,10.2,0,15.3-0.1c11.2-0.1,22.4-0.1,33.5-0.2c11-0.1,22-0.2,33-0.2c11.1-0.1,22.2-0.2,33.3-0.4c2.8,0,5.6,0,8.4-0.1   c2.8,0,5.5-0.1,8.3-0.1c5.4-0.1,10.8-0.1,16.3-0.2c4.8,0,9.6-0.1,14.4-0.2c4.9,0,9.8-0.1,14.7-0.2c3,0,6-0.1,8.9-0.1   c0.1,0.4,0.4,0.7,0.6,1c0.7,0.8,1.4,1.6,2.1,2.4c0.8,0.9,1.6,1.8,2.4,2.7c0.9,1,1.9,2.1,2.9,3.1c1.1,1.2,2.2,2.3,3.3,3.4   c1,1,2.1,1.9,3.1,2.9c1.7,1.5,3.3,3.1,5,4.6c1.5,1.3,3,2.7,4.5,4c0.9,0.8,1.8,1.6,2.7,2.4c0.3,0.3,0.7,0.6,1,0.9   c0.3,0.3,0.6,0.6,1,0.8c0.1,0.1,0.3,0.1,0.4,0.1c0.4,0,0.7-0.2,0.9-0.5C301,36.5,300.9,35.9,300.6,35.4z">
+                                    </path>
+                                    <path fill="currentColor"
+                                        d="M299.4,35.4c0.2-0.3,0.5-0.5,0.7-0.7c0.2-0.2,0.5-0.4,0.7-0.6c0.6-0.5,1.2-1,1.8-1.5c1.3-1.2,2.6-2.4,3.9-3.5   c1.5-1.3,3-2.6,4.4-3.9c1.9-1.8,3.9-3.5,5.8-5.4c0,0-0.1,0.1-0.1,0.1c0.8-0.7,1.5-1.5,2.2-2.2c1-1.1,2.1-2.2,3.1-3.3   c0.9-1,1.8-1.9,2.6-2.9c0.7-0.7,1.4-1.5,2.1-2.3c-2.2,0-4.4,0-6.6,0c0,0,0,0.1,0,0.1c-0.3,0.5-0.7,0.9-1,1.3   c-1.4,1.7-2.8,3.3-4.3,4.9c-2.5,2.6-5.1,5.2-7.7,7.6c-0.8,0.8-1.7,1.6-2.5,2.3c-0.3,0.3-0.7,0.7-1,1c-0.4,0.3-0.7,0.7-1.1,1   c-0.3,0.2-0.6,0.3-0.8,0.3c-0.4,0-0.8-0.2-1-0.6c-0.4-0.6-0.4-1.4,0.1-1.9c0.4-0.5,1-0.9,1.4-1.4c0.5-0.4,0.9-0.9,1.4-1.3   c1.2-1.1,2.3-2.2,3.5-3.4c0,0,0,0,0,0c2.5-2.4,4.9-4.9,7.2-7.4c0.7-0.7,1.3-1.4,2-2.1c0.4-0.5,0.8-0.9,1.2-1.4   c0.3-0.3,0.6-0.6,1-0.9c0.1-0.6,0.6-1.1,1.2-1.1c4.3,0,8.5,0.1,12.8,0.1c4.9,0,9.7,0,14.6,0c4.5,0,8.9,0.1,13.4,0.1   c5.2,0,10.4,0.1,15.6,0.1c2.8,0,5.6,0,8.3,0c2.7,0,5.5,0,8.2,0c11.2,0,22.4,0.1,33.7,0.2c5.5,0,11,0.1,16.5,0.1   c5.3,0,10.7,0.1,16,0.1c11.2,0.1,22.3,0.2,33.5,0.4c10.8,0.1,21.6,0.2,32.4,0.3C535.3,7.9,546.1,8,557,8.1   c5.3,0.1,10.6,0.2,15.8,0.2c2.4,0,4.8,0.1,7.2,0.2c0.8,0,1.6,0,2.4,0.1c0.2,0,0.4,0.1,0.5,0.1c0.2,0,0.4,0.1,0.5,0.2   c2.1,1.3,4.1,2.7,6.1,4.2c0,0-0.1-0.1-0.1-0.1c1,0.7,1.9,1.5,2.9,2.2c0,0,0,0,0,0c0,0,0,0,0,0h0c1.1,0.8,2.2,1.6,3.3,2.4   c0.5,0.4,1,0.7,1.6,1.1c0.3,0.2,0.5,0.4,0.8,0.6c0,0,0,0,0,0c0,0,0,0,0,0c0.3,0.3,0.5,0.8,0.3,1.3c-0.2,0.4-0.5,0.7-0.9,0.7   c-0.1,0-0.1,0-0.1,0c-0.2,0-0.4-0.1-0.6-0.2c-0.4-0.2-0.8-0.5-1.2-0.7c-0.9-0.6-1.8-1.2-2.7-1.8c-3.5-2.3-6.9-4.9-10.5-7.1   c0,0-0.1-0.1-0.1-0.1c-0.1,0-0.3,0-0.4,0c-1.6,0.1-3.3,0.1-4.9,0.1c-0.5,0-0.9,0-1.4,0c0.2,0.1,0.3,0.2,0.5,0.4   c0,0-0.1-0.1-0.1-0.1c0.2,0.2,0.4,0.3,0.7,0.5c0,0-0.1-0.1-0.1-0.1c1.4,1,2.8,2.1,4.2,3.1c2.3,1.6,4.5,3.3,6.7,5c0,0,0,0,0,0   c1.4,1,2.8,2,4.2,3c1.3,0.9,2.7,1.9,4,2.8c1,0.7,2,1.4,3.1,2.2c0.3,0.2,0.6,0.4,0.9,0.7c0.1,0.1,0.2,0.2,0.3,0.3   c0.1,0.1,0.1,0.2,0.2,0.4c0,0.1,0,0.2,0,0.3c0,0,0,0,0,0c0,0.4-0.2,0.8-0.5,0.9c-0.2,0.1-0.3,0.1-0.5,0.1c-0.1,0-0.2,0-0.3,0   c-0.3-0.1-0.7-0.3-1-0.5c-1-0.6-2.1-1.3-3.1-2c-2.8-2-5.7-4-8.5-6.1c-2.9-2.1-5.8-4.4-8.7-6.5c-1.7-1.3-3.4-2.6-5.2-3.9   c0,0,0,0,0.1,0c-0.1-0.1-0.2-0.2-0.4-0.3c-0.1-0.1-0.2-0.2-0.3-0.3c-0.4,0-0.7,0-1.1,0c-1.9,0-3.9,0-5.9,0c-1.3,0-2.5,0-3.8,0   c1.5,1.2,2.9,2.4,4.4,3.5c3.2,2.5,6.3,5,9.5,7.4c0,0-0.1-0.1-0.1-0.1c0.1,0.1,0.2,0.1,0.3,0.2c2,1.5,4,2.9,6,4.4   c1.9,1.4,3.8,2.7,5.7,4c2.2,1.6,4.5,3.2,6.7,4.8c0.7,0.5,1.4,1,2.1,1.6c0.4,0.3,0.9,0.8,1,1.4c0,0.6-0.3,1.2-1,1.2c0,0,0,0,0,0   c-0.4,0-0.7-0.2-1-0.5c-1.6-1.1-3.2-2.2-4.8-3.3c-2.1-1.4-4.2-2.8-6.3-4.3c-1.9-1.3-3.7-2.6-5.6-3.9c-2-1.4-4-2.9-6-4.4   c-2.9-2.2-5.8-4.5-8.7-6.8c-1.7-1.4-3.4-2.7-5.1-4.2c-0.3-0.2-0.4-0.6-0.5-1c-0.3,0-0.6,0-0.9,0c-2.8,0-5.6,0-8.4,0   c-5.3,0-10.5-0.1-15.8-0.1c-5.6,0-11.3-0.1-16.9-0.1c-5.1-0.1-10.2,0-15.3-0.1c-11.2-0.1-22.4-0.1-33.5-0.2c-11-0.1-22-0.2-33-0.2   c-11.1-0.1-22.2-0.2-33.3-0.4c-2.8,0-5.6,0-8.4-0.1c-2.8,0-5.5-0.1-8.3-0.1c-5.4-0.1-10.8-0.1-16.3-0.2c-4.8,0-9.6-0.1-14.4-0.2   c-4.9,0-9.8-0.1-14.7-0.2c-3,0-6-0.1-8.9-0.1c-0.1,0.4-0.4,0.7-0.6,1c-0.7,0.8-1.4,1.6-2.1,2.4c-0.8,0.9-1.6,1.8-2.4,2.7   c-0.9,1-1.9,2.1-2.9,3.1c-1.1,1.2-2.2,2.3-3.3,3.4c-1,1-2.1,1.9-3.1,2.9c-1.7,1.5-3.3,3.1-5,4.6c-1.5,1.3-3,2.7-4.5,4   c-0.9,0.8-1.8,1.6-2.7,2.4c-0.3,0.3-0.7,0.6-1,0.9c-0.3,0.3-0.6,0.6-1,0.8c-0.1,0.1-0.3,0.1-0.4,0.1c-0.4,0-0.7-0.2-0.9-0.5   C299,36.5,299.1,35.9,299.4,35.4z">
+                                    </path>
+                                </g>
+                            </svg></div>
+                    </div>
+                </li>
+            </ul>
         </div>
 
-        <!-- Footer Branding -->
-        <div class="footer-branding">
-            <img src="logo.png" alt="شعار مكتب الظفيري" class="footer-logo">
-            <p class="copy-text">© 2026 مكتب عبدالله الظفيري للمحاماة. جميع الحقوق محفوظة.</p>
-        </div>
     </div>
 
-</body>
+    <footer>
+        <div class="logo-container">
+            <img class="footer-svg" src="https://assets.nicepagecdn.com/13a8c0f7/6649815/images/logo.png  "
+                alt="Dhafiri" width="80" height="auto">
+        </div>
+    </footer>
 
-</html>
+</div>
